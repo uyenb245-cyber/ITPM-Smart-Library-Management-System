@@ -1,0 +1,6 @@
+{
+  "name": "Smart Library Management System",
+  "description": "A complete, production-ready library platform featuring landing page, multi-role auth, books catalog, borrow request approval, return management, and user portal with overdue and fine systems.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

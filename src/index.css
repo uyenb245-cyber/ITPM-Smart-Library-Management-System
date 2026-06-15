@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-[#6D5DF6]: #6D5DF6;
+  --color-[#7C4DFF]: #7C4DFF;
+  --color-[#050816]: #050816;
+  --color-[#111936]: #111936;
+  --color-[#10B981]: #10B981;
+  --color-[#F59E0B]: #F59E0B;
+  --color-[#EF4444]: #EF4444;
+
+  --color-primary: #6D5DF6;
+  --color-secondary: #7C4DFF;
+  --color-dark-bg: #050816;
+  --color-dark-card: #111936;
+  --color-success: #10B981;
+  --color-warning: #F59E0B;
+  --color-danger: #EF4444;
+
+  --font-serif: "Playfair Display", "Georgia", ui-serif, serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Base custom styles to reinforce our dark editorial coding aesthetic */
+body {
+  background-color: #050816;
+  color: #F5F2ED;
+  font-family: "Inter", sans-serif;
+}
+
+/* Elegant sleek scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: #050816;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(109, 93, 246, 0.3);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(124, 77, 255, 0.6);
+}
